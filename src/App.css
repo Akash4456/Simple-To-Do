@@ -1,0 +1,65 @@
+body{
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  background-color: #45789d;
+}
+
+h1 {
+  text-align: center;
+}
+
+
+.input-container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.input-container > input{
+  width: 300px;
+  height: 30px;
+  font-size: 1.25rem;
+}
+
+.input-container > button{
+  width: 40px;
+  height: 40px;
+  background-color: red;
+  border-radius: 20px;
+  font-size: 1.25rem;
+  margin-top: 10px;
+}
+.input-container > button:hover{
+  cursor: pointer;
+}
+
+.container{
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.to-do{
+  width: 500px;
+  margin-top: 15px;
+  font-size: 1.2rem;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 10px;
+  background-color: #F1FaEE;
+  padding: 0px 5px;
+}
+
+.action > button{
+  background-color: red;
+  color: white;
+  height: 30px;
+  width: 75px;
+  border-radius: 10px;
+  margin-top: 15px;
+  font-size: 1.05rem;
+  margin-left: 10px;
+}
+.action > button:hover{
+  cursor: pointer;
+}
